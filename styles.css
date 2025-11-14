@@ -1,0 +1,228 @@
+@import url(https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap%27);
+
+:root {
+    --primary-color: #8360c3;
+    --secondary-color: ##2ebf91;
+    --background-color: #fff;
+    --text-color: #333;
+}
+
+
+*{
+    margin:0;
+    padding: 0;
+    font-family: 'poppins',sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: linear-gradient(to right,#8360c3,#2ebf91);
+}
+
+.container{
+    position: relative;
+    max-width: 900px;
+    width: 100%;
+    background: var(--background-color);
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.container header{
+    font-size: 1.5rem;
+    color: var(--text-color);
+    font-weight: 500;
+    text-align: center;
+}
+
+.container .form{
+    margin-top: 20px;
+}
+.form h2{
+    margin-top: 15px;
+    font-size: 1.1rem;
+}
+.form .input-box{
+    width: 100%;
+    margin-top: 20px;
+}
+
+.input-box label{
+    color: #333;
+}
+
+.form :where(.input-box input, .select-box){
+    position: relative;
+    height: 50px;
+    width: 100%;
+    outline: none;
+    font-size: 1rem;
+    color: #707070;
+    margin-top: 8px;
+    border: 2px solid #ddd;
+    padding: 0 15px;
+    border-radius: 8px;
+}
+
+.form .column{
+    display: flex;
+    column-gap: 15px;
+}
+.form .gender{
+    margin-top: 20px;
+}
+
+.gender h2{
+    color: #333;
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.form :where(.gender-pilihan, .gdr){
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+    flex-wrap: wrap;
+}
+.form .gdr{
+    column-gap: 5px;
+}
+
+.form :where(.gdr input, .gdr label){
+    cursor: pointer;
+}
+
+.gdr label{
+    color: #707070;
+}
+
+.select-box select{
+    height: 100%;
+    width: 100%;
+    outline: none;
+    border: none;
+    color: #707070;
+    font-size: 1rem;
+}
+
+.keahlian h2{
+    color: #333;
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.form .keahlian{
+    margin-top: 15px;
+}
+.form :where(.ahli-pilihan input, label .checkbox){
+    margin-top: 20px;
+    font-size: 1rem;
+    width: 13px;
+    height: 13px;
+    cursor: pointer;
+}
+
+.form .tiket{
+    margin-top: 20px;
+}
+
+.tiket h2{
+    color: #333;
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.form :where(.tiket-pilihan, .tkt){
+    display: flex;
+    align-items: center;
+    column-gap: 20px;
+    flex-wrap: wrap;
+}
+.form .tkt{
+    column-gap: 5px;
+}
+
+.workshop h2{
+    color: #333;
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 8px;
+    margin-top: 20px;
+}
+
+.form .workshop{
+    margin-top: 15px;
+}
+.form :where(.work-pilihan input, label .checkbox){
+    margin-top: 20px;
+    font-size: 1rem;
+    width: 13px;
+    height: 13px;
+    cursor: pointer;
+}
+
+
+
+.form button{
+    height: 55px;
+    width: 100%;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 400;
+    margin-top: 50px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    background-color: #2ebf91;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+button:hover {
+    background:linear-gradient(to right,#8360c3,#2ebf91);
+    color: black;
+    background-color: #8360c3;
+    border: 0.1rem solid #333;
+}
+
+button::before {
+    content: '\2713';
+    display: inline-block;
+    margin-right: 5px;
+}
+
+ 
+
+.form .input-file{
+    width: 100%;
+    margin-top: 20px;
+    
+}
+
+.form :where(.input-file input){
+    position: relative;
+    height: 50px;
+    width: 100%;
+    outline: none;
+    font-size: 1rem;
+    color: #707070;
+    margin-top: 8px;
+    border: 2px solid #ddd;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    .column {
+        flex-direction: column;
+    }
+}
+
+ 

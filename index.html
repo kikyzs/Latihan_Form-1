@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Formulir Pendaftaran</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <section class="container">
+        <header>Formulir Pendaftaran</header>
+        <form class="form" action="#" method="post" enctype="multipart/form-data">
+            <h2>Informasi Pribadi:</h2>
+            <div class="input-box">
+                <label>Nama Lengkap</label>
+                <input type="text" placeholder="Masukkan Nama Lengkap" required>
+            </div>
+            <div class="input-box">
+                <label>Alamat Email</label>
+                <input type="email" placeholder="Masukkan Alamat Email" required>
+            </div>
+            <div class="column">
+                <div class="input-box">
+                    <label>Nomor Telpon</label>
+                    <input type="number" placeholder="Masukkan Nomor Telepon" required>
+                </div>
+                <div class="input-box">
+                    <label>Tanggal Lahir</label>
+                    <input type="date" placeholder="Masukkan Tanggal Lahir" required>
+                </div>
+            </div>
+            <div class="gender">
+                <h2>Jenis Kelamin</h2>
+                <div class="gender-pilihan">
+                    <div class="gdr">
+                        <input type="radio" id="pria" name="gender">
+                        <label for="pria">Laki-laki</label>
+                    </div>
+                    <div class="gdr">
+                        <input type="radio" id="cewe" name="gender">
+                        <label for="cewe">Perempuan</label>
+                    </div>
+                </div>
+            </div>
+            <div class="input-box adress">
+                <label>Pilih Negara</label>
+                <div class="column">
+                    <div class="select-box">
+                        <select>
+                            <option hidden>Indonesia</option>
+                            <option>Indinesia</option>
+                            <option>Jepang</option>
+                            <option>Korea</option>
+                            <option>Belanda</option>
+                            <option>Spanyol</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <h2>Informasi Pekerjaan & Pendidikan:</h2>
+            <div class="column">
+                <div class="input-box">
+                    <label>Nama Institusi/Perusahaan</label>
+                    <input type="text" placeholder="Masukkan Nama Institusi/Perusahaan" required>
+                </div>
+                <div class="input-box">
+                    <label>Posisi/Jabatan</label>
+                    <input type="text" placeholder="Masukkan Posisi/Jabatan" required>
+                </div>
+            </div>
+            <div class="keahlian">
+                <h2>Bidang Keahlian</h2>
+                <div class="ahli-pilihan">
+                    <div class="checkbox">
+                        <input type="checkbox" id="cek1" name="keahlian" >
+                        <label for="cek1">Frontend Development</label>
+                    </div>
+                    <div class="checkbox">
+                        <input type="checkbox" id="cek2" name="keahlian" >
+                        <label for="cek2">Backend Development</label>
+                    </div>
+                    <div class="checkbox">
+                        <input type="checkbox" id="cek3" name="keahlian" >
+                        <label for="cek3">AI/ML</label>
+                    </div>
+                    <div class="checkbox">
+                        <input type="checkbox" id="cek4" name="keahlian" >
+                        <label for="cek4">UI/UX</label>
+                    </div>
+                    <div class="checkbox">
+                        <input type="checkbox" id="cek5" name="keahlian" >
+                        <label for="cek5">Cybersecurity</label>
+                    </div>
+                </div>
+            </div>
+            <h2>Preferensi Event:</h2>
+            <div class="tiket">
+                <h2>Jenis Tiket</h2>
+                <div class="tiket-pilihan">
+                    <div class="tkt">
+                        <input type="radio" id="tkt1" name="tiket">
+                        <label for="tkt1">Regular</label>
+                    </div>
+                    <div class="tkt">
+                        <input type="radio" id="tkt2" name="tiket">
+                        <label for="tkt2">VIP</label>
+                    </div>
+                    <div class="tkt">
+                        <input type="radio" id="tkt3" name="tiket">
+                        <label for="tkt3">Online</label>
+                    </div>
+                </div>
+            </div>
+            <div class="workshop">
+                <h2>Pilih Sesi Workshop</h2>
+                <div class="work-pilihan">
+                    <div class="checkbox">
+                        <input type="checkbox" id="cek1" name="keahlian" >
+                        <label for="cek1">AI for Web Development</label>
+                    </div>
+                    <div class="checkbox">
+                        <input type="checkbox" id="cek2" name="keahlian" >
+                        <label for="cek2">Advanced JavaScript</label>
+                    </div>
+                    <div class="checkbox">
+                        <input type="checkbox" id="cek3" name="keahlian" >
+                        <label for="cek3">Cloud Computing</label>
+                    </div>
+                    <div class="checkbox">
+                        <input type="checkbox" id="cek4" name="keahlian" >
+                        <label for="cek4">Data Encryption</label>
+                    </div>
+                </div>
+            </div>
+            <div class="input-box">
+                <label>Kode Voucher Diskon</label>
+                <input type="text" placeholder="Masukkan Kode Jika Ada" required>
+            </div>
+            <h2>Bukti Pendaftaran & Konfirmasi</h2>
+            <div class="input-file">
+                <label>Kode Voucher Diskon</label>
+                <input type="file" placeholder="Masukkan Kode Jika Ada" required>
+            </div>
+            <div class="workshop">
+                <div class="work-pilihan">
+                    <div class="checkbox">
+                        <input type="checkbox" id="syarat" name="keahlian" required>
+                        <label for="syarat">Setujui Syarat & Ketentuan</label>
+            <button type="submit">Kirim</button>
+        </form>
+    </section>
+</body>
+
+</html>
